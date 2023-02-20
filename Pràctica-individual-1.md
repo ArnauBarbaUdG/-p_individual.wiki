@@ -1,0 +1,3 @@
+He seguit el tutorial del PDF i no he tingut cap inconvenient ni problema. La unica cosa mitjanament destacable ha estat el no saber i aprendre a com compartir el link de penjar la web a BAS.
+
+He obtingut el "Personal Access Token" gràcies al primer link del propi GITHUB. Segons la pàgina s'ha d'anar a l'apartat d' Ajustes i a Developer Settings i clicar a la opció clàssica. Un cop hem fet això hem hagut de generar un nou token, de nou en mode clàssic. Un cop això realitzat, canviem la opció de que no expiri a "no expirar mai" i modifiquem els permisos de "repo". 
