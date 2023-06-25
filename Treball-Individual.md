@@ -33,4 +33,6 @@ Pel que fa a les cartes, i interpretant l'enunciat de forma pròpia, he triat no
 
 El rànquing només engloba les puntuacions del Mode 2, ja que segons la meva lògica, en el Mode 1, a l'haver un sol nivell i una puntuació màxima de 100 punts, li treuria espai i visiblitat a les puntuacions realment importants, que són les que es poden elevar en nombres extremadaments alts.
 
+En les diverses pantalles del joc, tant en Mode 1 com en Mode 2, volia col·locar un botó de "Tornar" per tenir una altre forma de sortir del joc, no obstant, el botó es situa per darrera de la pantalla que es forma per al joc, impedint així el seu funcionament. 
+
 Finalment, he estat fent en el treball en una pantalla de grans dimensions, tanmateix, ara en executar-ho de forma ràpida en el portàtil, al ser una pantalla més petita, es veu tota la composició de la pantalla més apretada i compacta. En els primers nivells no ha d'haver-hi problema, encara que, en el Mode 2, en sumar ja uns quants nivells, pot haver sol·lapacions d'elements.
