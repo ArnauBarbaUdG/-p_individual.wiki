@@ -17,7 +17,7 @@ En el **Mode 2**, l'inici és igual al mode anterior, no obstant, la dificultat 
 # DESCRIPCIÓ DE LES PARTS MÉS RELLEVANTS DE LA IMPLEMENTACIÓ 
 Sota el meu parer, les parts més rellevants de la implementació són 3, seguidament descriuré els mètodes utilitzats per a solventar cada una d'elles:
 
-**Mode 2**: 
+**Mode 2**: Aquest nou mode de joc, a l'haver de crear nivells com qui diu, infinits, he realitzat la tasca gràcies a _SetTimeout_, a "this.xxx" i a l'increment de variables en casos donats.
 
 **Rànquing**: Per a la realitazció del rànquing m'ha sigut clau utilitzar **sessionsStorage** i **localStorage**, que he situat al fitxer de _JavaScript_ "Load". A més a més dels Storage. per a carregar correctament les puntuacions, he hagut de situar 2 **loadpage** en el codi, un cridant a carregar el mode de joc 1 i l'altre cridant a carregar el mode de joc 2.
 
@@ -25,3 +25,10 @@ Sota el meu parer, les parts més rellevants de la implementació són 3, seguid
 
 ***
 # CONCLUSIONS I PROBLEMES TROBATS
+Per concloure el document, vull destacar que li he dedicat un bon sumatori d'hores al treball, i que tot i què no estigui de 10, (al faltar-li algunes coses concretes com les opcions del Mode 2) estic bastant satisfet de tot plegat.
+
+Un petit _bug_ que de tant en tant succeix, és que a vegades al clicar per a jugar al Mode 1, la pantalla es queda congelada en negre i s'ha d'esperar uns segons o inclús refrescar la pàgina per a que es carregui tot correctament. Com he dit anteriorment, això succeeix molt de tant en tant, però trobava necesàri comentar-ho.
+
+Pel que fa a les cartes, i interpretant l'enunciat de forma pròpia, he triat no col·locar les pròpies cartes del _Memory_ de forma completament horitzontal com haviem fet en classes anteriors, ja que al no especificar-ho explícitament, i a l'agradar-me més la manera de mostrar-les en dos nivell diferents, he près aquesta decisió.
+
+Per últim, he estat fent en el treball en una pantalla de grans dimensions, no obstant, ara en executar-ho de forma ràpida en el portàtil, al ser una pantalla més petita, es veu tota la composició de la pantalla més apretada i compacta. En els primers nivells no ha d'haver problema, encara que, en el Mode 2, en sumar ja uns quants nivells, pot haver sol·lapacions d'elements.
