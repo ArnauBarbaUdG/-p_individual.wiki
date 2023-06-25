@@ -21,7 +21,7 @@ Sota el meu parer, les parts més rellevants de la implementació són 3, seguid
 
 **Rànquing**: Per a la realitazció del rànquing m'ha sigut clau utilitzar **sessionsStorage** i **localStorage**, que he situat al fitxer de _JavaScript_ "Load". A més a més dels Storage. per a carregar correctament les puntuacions, he hagut de situar 2 **loadpage** en el codi, un cridant a carregar el mode de joc 1 i l'altre cridant a carregar el mode de joc 2.
 
-**Guardar/carregar partida**: Per a permetre conseguir aquesta opció per al jugador, hem creat un botó (un en cada dels dos modes) que permet guardar la partida. En fer clic al botó, es guarden les dades rellevants del joc en l'objecte partida. Seguidament, s'emmagatzema aquest objecte en el array arrayPartides, que es guarda en l'emmagatzematge local (localStorage).
+**Guardar/carregar partida**: Per a permetre conseguir aquesta opció per al jugador, hem creat un botó (un en cada dels dos modes) que permet guardar la partida. En fer clic al botó, es guarden les dades rellevants del joc en l'objecte partida. Seguidament, s'emmagatzema aquest objecte en l'array _arrayPartides_, que es guarda en l'emmagatzematge local (_localStorage_).
 
 ***
 # CONCLUSIONS I PROBLEMES TROBATS
