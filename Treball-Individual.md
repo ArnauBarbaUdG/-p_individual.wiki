@@ -31,4 +31,6 @@ Un petit _bug_ que de tant en tant succeïx, és que a vegades al clicar per a j
 
 Pel que fa a les cartes, i interpretant l'enunciat de forma pròpia, he triat no col·locar les pròpies cartes del _Memory_ de forma completament horitzontal com havíem fet en classes anteriors, ja que al no especificar-ho explícitament, i a l'agradar-me més la manera de mostrar-les en dos nivells diferents, he pres aquesta decisió.
 
+El rànquing només engloba les puntuacions del Mode 2, ja que segons la meva lògica, en el Mode 1, a l'haver un sol nivell i una puntuació màxima de 100 punts, li treuria espai i visiblitat a les puntuacions realment importants, que són les que es poden elevar en nombres extremadaments alts.
+
 Finalment, he estat fent en el treball en una pantalla de grans dimensions, tanmateix, ara en executar-ho de forma ràpida en el portàtil, al ser una pantalla més petita, es veu tota la composició de la pantalla més apretada i compacta. En els primers nivells no ha d'haver-hi problema, encara que, en el Mode 2, en sumar ja uns quants nivells, pot haver sol·lapacions d'elements.
