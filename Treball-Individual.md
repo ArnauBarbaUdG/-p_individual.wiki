@@ -25,10 +25,10 @@ Sota el meu parer, les parts més rellevants de la implementació són 3, seguid
 
 ***
 # CONCLUSIONS I PROBLEMES TROBATS
-Per concloure el document, vull destacar que li he dedicat un bon sumatori d'hores al treball, i que tot i què no estigui de 10, (al faltar-li algunes coses concretes com les opcions del Mode 2) estic bastant satisfet de tot plegat.
+Per concloure el document, vull destacar que li he dedicat un bon sumatori d'hores al treball, i que tot i que no estigui de 10, (en faltar-li algunes coses concretes com les opcions del Mode 2) estic bastant satisfet de tot plegat.
 
-Un petit _bug_ que de tant en tant succeix, és que a vegades al clicar per a jugar al Mode 1, la pantalla es queda congelada en negre i s'ha d'esperar uns segons o inclús refrescar la pàgina per a que es carregui tot correctament. Com he dit anteriorment, això succeeix molt de tant en tant, però trobava necesàri comentar-ho.
+Un petit _bug_ que de tant en tant succeïx, és que a vegades al clicar per a jugar al Mode 1, la pantalla es queda congelada en negre i s'ha d'esperar uns segons o inclús refrescar la pàgina perquè es carregui tot correctament. Com he dit anteriorment, això succeeix molt de tant en tant, però trobava necessari comentar-ho.
 
-Pel que fa a les cartes, i interpretant l'enunciat de forma pròpia, he triat no col·locar les pròpies cartes del _Memory_ de forma completament horitzontal com haviem fet en classes anteriors, ja que al no especificar-ho explícitament, i a l'agradar-me més la manera de mostrar-les en dos nivell diferents, he près aquesta decisió.
+Pel que fa a les cartes, i interpretant l'enunciat de forma pròpia, he triat no col·locar les pròpies cartes del _Memory_ de forma completament horitzontal com havíem fet en classes anteriors, ja que al no especificar-ho explícitament, i a l'agradar-me més la manera de mostrar-les en dos nivells diferents, he pres aquesta decisió.
 
-Per últim, he estat fent en el treball en una pantalla de grans dimensions, no obstant, ara en executar-ho de forma ràpida en el portàtil, al ser una pantalla més petita, es veu tota la composició de la pantalla més apretada i compacta. En els primers nivells no ha d'haver problema, encara que, en el Mode 2, en sumar ja uns quants nivells, pot haver sol·lapacions d'elements.
+Finalment, he estat fent en el treball en una pantalla de grans dimensions, tanmateix, ara en executar-ho de forma ràpida en el portàtil, al ser una pantalla més petita, es veu tota la composició de la pantalla més apretada i compacta. En els primers nivells no ha d'haver-hi problema, encara que, en el Mode 2, en sumar ja uns quants nivells, pot haver sol·lapacions d'elements.
