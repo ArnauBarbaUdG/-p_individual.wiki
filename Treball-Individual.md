@@ -5,3 +5,16 @@ El repte no ha estat solament en fer aquest canvi de llenguatge, també hem hagu
 
 
 ***
+# DESCRIPCIÓ DEL DISSENY DEL JOC
+Aquest joc té dos modes de joc:
+
+El **Mode 1** és una partida de _Memory_ tradicional. Segons de la forma en la que vulguem jugar, podem ajustar en l'apartat d'opcions, la dificultat i/o el nombre de cartes, (la dificultat consisteix en quants segons es mostren les cartes al jugador abans de començar la partida). 
+Per la resta és tot com de costum, el jugador ha de triar dues cartes iguals. En cas de que ho siguin, aquestes es mantindran boca-munt i es guanyaran punts; pel cas contrari, les cartes tornaran a la seva posició inicial, i se'ns restaran punts.
+
+En el **Mode 2**, l'inici és igual al mode anterior, no obstant, la dificultat augmenta a cadascun dels nivells  que es van succeïnt. Per a entendre-ho, aquest tindrà nivells infinits. A cada nivell que augmenti, es dificultarà en nombre de cartes i en nombre de combinacions.
+
+***
+# DESCRIPCIÓ DE LES PARTS MÉS RELLEVANTS DE LA IMPLEMENTACIÓ 
+Sota el meu parer, les parts més rellevants de la implementació són 3, seguidament descriuré els mètodes utilitzats per a solventar cada una d'elles:
+
+**Rànquing**: Per a la realitazció del rànquing m'ha sigut clau utilitzar ****sessionsStorage ****he creat
